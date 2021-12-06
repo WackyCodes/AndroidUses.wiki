@@ -22,7 +22,7 @@ and Restart your android Studio.
 
 After restart you'll find Task option as we saw previous version.
 
-![Find SHA1 Key ](https://photos.google.com/share/AF1QipMT88SGOYQwAopzrbfY9yTOjbtrPmo8YnlvAuzo8hyc7KHSvq52PoRETQRtmLZ2pA/photo/AF1QipPyQ_WVfmT5FrSONKTY_rRVklcEdlldrFDGjU9e?key=UUR5TDBueHZTSThGY2UwNjdNU042QjVqT25tZUl3)
+![Find SHA1 Key ](https://lh3.googleusercontent.com/pw/AM-JKLXWKQxaWc7-clGNAP5xy9DJ8M8nbQCUD1_wbyIDOkEUAyL8zxYv10Dyy2pMtagOvUervOilH0YZODOn9b_TmZvwa_n28_nO-Yd9A5Bh_HFQBZKEm3PtTpXn109-iGSdENbEHnLbo4FWeYHIzlSA0ib6=w786-h651-no?authuser=0)
 
 
  
