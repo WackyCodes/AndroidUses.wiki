@@ -17,7 +17,7 @@ So now I do apply many test case and find the right way to solve the problem.
 Check the below snipped.
 ![Gradle Setting](https://lh3.googleusercontent.com/pw/AM-JKLV9pWjMDYyRItUOMkTniqAzcnQr8QKXAT_oSXS0w2_yGPAtj04FJkd3bHEf6CXKpZAYgI8PhyOv0cyqs9dOuLiLV3WzJfOmNCRZr320SUwQFY8iNxnkh--AOeOv-rm3nusSi7iXwLSx0iUD5a9_pngj=w1217-h655-no?authuser=0)
 
-Just go to setting and Click on Experimental option and **Do un-Check 'Do Not Build Gradle List during Gradle Sync'**
+Just go to setting and Click on Experimental option and **Do un-Check _'Do Not Build Gradle List during Gradle Sync'_**
 and Restart your android Studio.
 
 After restart you'll find Task option as we saw previous version.
